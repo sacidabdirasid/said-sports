@@ -1,0 +1,6 @@
+{
+  "name": "Rai Sports",
+  "description": "Premium sports streaming and interactive football platform with live match tracking, fixtures, standings, and team portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
